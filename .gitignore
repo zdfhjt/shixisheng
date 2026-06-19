@@ -1,0 +1,13 @@
+# IDE
+.idea/
+*.iml
+
+# Maven
+shixiseng-analyzer/target/
+
+# Node
+shixiseng-web/node_modules/
+
+# OS
+.DS_Store
+Thumbs.db

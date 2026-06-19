@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: shixiseng-analyzer
+  data:
+    mongodb:
+      uri: mongodb://root:root123@192.168.150.101:27017/shixiseng?authSource=admin
+
+# 爬虫配置
+spider:
+  base-url: https://www.shixiseng.com
+  user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.0
+  delay: 500
+  max-pages: 100
+
+# 日志配置
+logging:
+  level:
+    com.example.shixiseng: DEBUG
+    org.springframework.data.mongodb: DEBUG
